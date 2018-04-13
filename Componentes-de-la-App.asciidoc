@@ -1,5 +1,5 @@
 ## Componentes que conforman la App
-
+image::https://www.lucidchart.com/publicSegments/view/6b3511bf-1d9f-4d6c-9805-ab4747d69130/image.png[Image]
 * Utilizamos para el FrontEnd HTML con estilo X de Boostrap 
 * Para la lógica del cliente se utiliza Angular 5
 * Se utilizará Hibernate para el mapeo de los objetos en la base
