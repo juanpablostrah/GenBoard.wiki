@@ -1,0 +1,6 @@
+## Componentes que conforman la App
+
+* Utilizamos para el FrontEnd HTML con estilo X de Boostrap 
+* Para la lógica del cliente se utiliza Angular 5
+* Se utilizará Hibernate para el mapeo de los objetos en la base
+* Para manejar las dependencias usaremos Spring
