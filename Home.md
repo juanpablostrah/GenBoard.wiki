@@ -4,4 +4,6 @@
 
 [Componentes de la App](https://github.com/juanpablostrah/GenBoard/wiki/Componentes-de-la-App)
 
+[Componentes de la App] (https://trello.com/b/NwZz0IK1/genboard)
+
 Stack Tecnólogico
