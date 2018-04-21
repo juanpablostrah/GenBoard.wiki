@@ -1,2 +1,0 @@
-## CASO DE USO#1:
-Los usuarios eligen la cantidad de dados a tirar, y que tipos de dados (4,6,8,10,12,20 caras); con sus correspondientes modificadores de cada uno. Al arrojarlos se muestra en el log, el resultado de dicha tirada.
