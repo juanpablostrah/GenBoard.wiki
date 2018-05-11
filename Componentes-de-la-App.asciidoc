@@ -1,6 +1,6 @@
 ## Componentes que conforman la App
-image::https://www.lucidchart.com/publicSegments/view/1a708d56-a1e1-4b3c-b738-0fae64891e1f/image.jpeg[Image]
-* Utilizamos para el FrontEnd HTML con material
+image::https://www.lucidchart.com/publicSegments/view/68577b68-557f-4050-b345-3eaef5f5691b/image.jpeg[Image]
+* Utilizamos para el FrontEnd HTML con Material
 * Para la lógica del cliente se utiliza Angular 5
-* Se utilizará Hibernate para el mapeo de los objetos en la base
+* Se utilizará LiquiBase para el mapeo de los objetos en la base
 * Para manejar las dependencias usaremos Spring
