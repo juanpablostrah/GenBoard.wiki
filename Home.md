@@ -6,4 +6,4 @@
 
 [Casos de Uso](https://github.com/juanpablostrah/GenBoard/wiki/Casos-de-Uso)
 
-Stack Tecnólogico
+[Diagrama de la Aplicación](https://www.lucidchart.com/publicSegments/view/728199f2-fef9-40a2-8d54-961a7bc85c52/image.jpeg)
