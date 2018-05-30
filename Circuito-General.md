@@ -7,17 +7,17 @@
 * Al crear la partida, también crea los personajes del juego.
 * Asigna roles a los mismos.
 ### Partida
-*Una partida puede ser creada por cualquier user logeado. 
-*Se le asignan distintos personajes, que luego va a ser tomados por otros usuarios.
-*Una partida no tiene fin, ya que eso lo definen los jugadores a medida que avanzan en la aventura en la que estén.
+* Una partida puede ser creada por cualquier user logeado. 
+* Se le asignan distintos personajes, que luego va a ser tomados por otros usuarios.
+* Una partida no tiene fin, ya que eso lo definen los jugadores a medida que avanzan en la aventura en la que estén.
 Roles
-*Hay dos roles principales, de GameMaster. Quien narra la historia del juego y establece el modo de la partida: narración o combate.
-*El GameMaster es el único que puede iniciar la “iniciativa” para el comienzo de la ronda de tirada de dados.
-*Rol Player, toma al rol de un personaje dentro juego.
+* Hay dos roles principales, de GameMaster. Quien narra la historia del juego y establece el modo de la partida: narración o combate.
+* El GameMaster es el único que puede iniciar la “iniciativa” para el comienzo de la ronda de tirada de dados.
+* Rol Player, toma al rol de un personaje dentro juego.
 
 ### Tablero de Partida
-*Es donde entran los jugadores una vez que se unen a la partida.
-*Ven a los demás jugadores que la conforman y puede interactuar con ellos (chat, videoconferencia, llamada)
-*Ven el mapa de la aventura en la que estén.
-*Es donde se ve la tirada de dados que van ejecutando los otros players a lo largo del juego.
-*Los players solo pueden tirar dados cuando se esté en modo combate y sea su correspondiente turno.
+* Es donde entran los jugadores una vez que se unen a la partida.
+* Ven a los demás jugadores que la conforman y puede interactuar con ellos (chat, videoconferencia, llamada)
+* Ven el mapa de la aventura en la que estén.
+* Es donde se ve la tirada de dados que van ejecutando los otros players a lo largo del juego.
+* Los players solo pueden tirar dados cuando se esté en modo combate y sea su correspondiente turno.
