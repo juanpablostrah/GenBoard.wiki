@@ -7,3 +7,5 @@
 [Casos de Uso](https://github.com/juanpablostrah/GenBoard/wiki/Casos-de-Uso)
 
 [Diagrama de la Aplicación](https://drive.google.com/open?id=1ZNuQ7F3VyiwxiqFEdDJWlHPBF51F_5m3)
+
+[Circuito General](https://github.com/juanpablostrah/GenBoard/wiki/Circuito-General)
