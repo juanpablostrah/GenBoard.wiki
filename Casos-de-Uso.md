@@ -3,9 +3,24 @@
 
 Los usuarios eligen la cantidad de dados a tirar, y que tipos de dados (4,6,8,10,12,20 caras); con sus correspondientes modificadores de cada uno. Al arrojarlos se muestra en el log, el resultado de dicha tirada.
 
-![Diagrama](https://www.lucidchart.com/publicSegments/view/b3726f48-feda-4a44-a30d-d97efbad02a6/image.jpeg)
+![Diagrama](https://www.lucidchart.com/publicSegments/view/9ca946d3-6310-4431-8758-623951a7d297/image.png)
 ### Entrega 2:
 
 Se agrega que los usuarios pueden logearse con su cuenta, una vez logeados pueden elegir y unirse a una partida.
 
-![Diagrama](https://www.lucidchart.com/publicSegments/view/7033817a-d918-437a-ae68-011dc959c4cb/image.jpeg)
+![Diagrama](https://www.lucidchart.com/publicSegments/view/b071ecf8-d5b5-4abb-8fa9-3bd0fb9cccdf/image.png)
+
+### Entrega 3:
+
+Los usuarios crear la partida para que otros se conecten a ella; al momento de unirse a otra partida, poder elegir el nombre del personaje.
+
+![Diagrama](https://www.lucidchart.com/publicSegments/view/c25da395-7a55-4b0b-baf1-3028354dcf5b/image.png)
+
+### Entrega 4-5:
+
+Los usuarios que son DM, pueden iniciar la iniciativa, donde empieza el turno de tirada de dados de los personajes.
+Los logeados en una misma partida, pueden chatear entre sí.
+Una vez dentro de la partida podemos colocar y mover una ficha en el tablero.
+
+
+![Diagrama](https://www.lucidchart.com/publicSegments/view/b4c1c4d8-e339-44a3-990a-9dad6373b38d/image.png)
