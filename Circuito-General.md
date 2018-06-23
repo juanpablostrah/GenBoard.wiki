@@ -18,6 +18,7 @@ Roles
 ### Tablero de Partida
 * Es donde entran los jugadores una vez que se unen a la partida.
 * Ven a los demás jugadores que la conforman y puede interactuar con ellos (chat, videoconferencia, llamada)
+* Los jugadores tienen una ficha identificadora sobre el mismo.
 * Ven el mapa de la aventura en la que estén.
 * Es donde se ve la tirada de dados que van ejecutando los otros players a lo largo del juego.
 * Los players solo pueden tirar dados cuando sea su correspondiente turno.
