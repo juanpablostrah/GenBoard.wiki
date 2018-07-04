@@ -1,4 +1,4 @@
-# CASO DE USO 
+# CASOS DE USO 
 ### Entrega 1
 
 _**Elegir cantidad y tipo de dados a lanzar**_
@@ -49,10 +49,10 @@ Al unirse los jugadores a una misma partida, tendrán la posibilidad de intercam
 
 _**Colocar y mover ficha**_
 
+Una vez dentro de la partida, cada jugador puede colocar sobre el tablero una ficha a modo de identificar la posición/ubicación de su personaje. El jugador puede mover la ficha durante todo el juego, lo que servirá para mejorar la dinámica del juego y sólo podrá mover su ficha.
 
-Los usuarios que son DM, pueden iniciar la iniciativa, donde empieza el turno de tirada de dados de los personajes.
-Los logeados en una misma partida, pueden chatear entre sí.
-Una vez dentro de la partida podemos colocar y mover una ficha en el tablero.
+_**Iniciar iniciativa**_
 
+Los usuarios que tengan el rol DM (DungeonMaster) dentro de la partida pueden iniciar la iniciativa, que es lo que da comienzo para que el resto de lo jugadores puedan tirar los dados en un orden que se establecerá de acuerdo al valor del dado de 20 que tiren.
 
 ![Diagrama](https://www.lucidchart.com/publicSegments/view/b4c1c4d8-e339-44a3-990a-9dad6373b38d/image.png)
