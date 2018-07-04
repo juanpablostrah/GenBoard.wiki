@@ -25,7 +25,13 @@ Una vez que el usuario este dentro de la aplicación logeado, podrá listar toda
 
 ### Entrega 3:
 
-Los usuarios crear la partida para que otros se conecten a ella; al momento de unirse a otra partida, poder elegir el nombre del personaje.
+_**Elegir nombre al personaje**_
+
+Los usuarios cuando se quieran unir a una partida ya creada, se le permite que pueda elegir el nombre de su personaje, lo que le dá una personalidad dentro de la partida.
+
+_**Crear una partida**_
+
+Los usuarios logeados pueden crear sus propias partidas para que otros se conecten a ella. Al crearla deberá cargar una breve descripción de la historia que están atravesando en el momento del juego y algunos datos más para hacer más descriptiva la partida.
 
 ![Diagrama](https://www.lucidchart.com/publicSegments/view/c25da395-7a55-4b0b-baf1-3028354dcf5b/image.png)
 
