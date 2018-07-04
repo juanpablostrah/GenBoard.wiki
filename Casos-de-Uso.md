@@ -11,6 +11,8 @@ El jugador al momento de elegir los dados, puede agregarle modificadores a cada 
 
 ![Diagrama](https://www.lucidchart.com/publicSegments/view/9ca946d3-6310-4431-8758-623951a7d297/image.png)
 
+***
+
 ### Entrega 2:
 
 _**Login**_
@@ -22,6 +24,8 @@ _**Listar y unirse a una partida**_
 Una vez que el usuario este dentro de la aplicación logeado, podrá listar todas las partidas que hay disponibles para conectarse.
 
 ![Diagrama](https://www.lucidchart.com/publicSegments/view/b071ecf8-d5b5-4abb-8fa9-3bd0fb9cccdf/image.png)
+
+***
 
 ### Entrega 3:
 
@@ -35,7 +39,16 @@ Los usuarios logeados pueden crear sus propias partidas para que otros se conect
 
 ![Diagrama](https://www.lucidchart.com/publicSegments/view/c25da395-7a55-4b0b-baf1-3028354dcf5b/image.png)
 
+***
+
 ### Entrega 4-5:
+
+_**Chatear**_
+
+Al unirse los jugadores a una misma partida, tendrán la posibilidad de intercambiar mensajes entres ellos en forma de chat, los cuales serán visibles por todos los jugadores que estén dentro de la misma.
+
+_**Colocar y mover ficha**_
+
 
 Los usuarios que son DM, pueden iniciar la iniciativa, donde empieza el turno de tirada de dados de los personajes.
 Los logeados en una misma partida, pueden chatear entre sí.
