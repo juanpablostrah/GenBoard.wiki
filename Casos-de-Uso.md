@@ -1,9 +1,16 @@
 # CASO DE USO 
 ### Entrega 1
 
-Los usuarios eligen la cantidad de dados a tirar, y que tipos de dados (4,6,8,10,12,20 caras); con sus correspondientes modificadores de cada uno. Al arrojarlos se muestra en el log, el resultado de dicha tirada.
+_**Elegir cantidad y tipo de dados a lanzar**_
+
+Los usuarios al entrar en el tablero en la partida, pueden elegir la cantidad de dados a tirar y que tipos de dados (4,6,8,10,12,20 caras). Al arrojarlos se muestra en el log, el resultado de dicha tirada.
+
+_**Agregar modificadores a los dados**_
+
+El jugador al momento de elegir los dados, puede agregarle modificadores a cada uno, tanto positivos como negativos, que se aplicaran al resultado. Un modificar +1 a un dado de 20 caras, que sacó un 5, en resultado final será la el incremento en uno (5+1) = 6.
 
 ![Diagrama](https://www.lucidchart.com/publicSegments/view/9ca946d3-6310-4431-8758-623951a7d297/image.png)
+
 ### Entrega 2:
 
 Se agrega que los usuarios pueden logearse con su cuenta, una vez logeados pueden elegir y unirse a una partida.
