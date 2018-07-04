@@ -13,7 +13,13 @@ El jugador al momento de elegir los dados, puede agregarle modificadores a cada 
 
 ### Entrega 2:
 
-Se agrega que los usuarios pueden logearse con su cuenta, una vez logeados pueden elegir y unirse a una partida.
+_**Login**_
+
+El usuario para ingresar a la aplicación debe colocar su username y contraseña. Si los datos que agrego son correctos se lo redirecciona a la home de la web.
+
+_**Listar y unirse a una partida**_
+
+Una vez que el usuario este dentro de la aplicación logeado, podrá listar todas las partidas que hay disponibles para conectarse.
 
 ![Diagrama](https://www.lucidchart.com/publicSegments/view/b071ecf8-d5b5-4abb-8fa9-3bd0fb9cccdf/image.png)
 
