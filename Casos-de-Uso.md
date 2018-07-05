@@ -53,7 +53,7 @@ Al unirse los jugadores a una misma partida, tendrán la posibilidad de intercam
 
 _**Colocar y mover ficha**_
 
-Una vez dentro de la partida, cada jugador puede colocar sobre el tablero una ficha a modo de identificar la posición/ubicación de su personaje. El jugador puede mover la ficha durante todo el juego, lo que servirá para mejorar la dinámica del juego y sólo podrá mover su ficha.
+Una vez dentro de la partida, cada jugador puede colocar sobre el tablero una ficha a modo de identificar la posición/ubicación de su personaje. El jugador puede mover la ficha durante todo momento, lo que servirá para mejorar la dinámica del juego; solamente podrá mover su ficha.
 
 _**Iniciar iniciativa**_
 
