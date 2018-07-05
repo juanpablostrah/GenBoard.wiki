@@ -13,7 +13,7 @@ _**Cambiar fondo del tablero**_
 
 Los jugadores tienen la posibilidad de subir una imagen para usar como tablero, representará el mapa de la historía en la que se encuentren y donde luego les servirá para marcar su posición.
 
-![Diagrama](https://www.lucidchart.com/publicSegments/view/9ca946d3-6310-4431-8758-623951a7d297/image.png)
+![Diagrama](https://www.lucidchart.com/publicSegments/view/0cd74331-ccde-4799-934d-a9abf19b6e4c/image.png)
 
 ***
 
@@ -27,7 +27,7 @@ _**Listar y unirse a una partida**_
 
 Una vez que el usuario este dentro de la aplicación logeado, podrá listar todas las partidas que hay disponibles para conectarse y ver algunos detalles de cada una.
 
-![Diagrama](https://www.lucidchart.com/publicSegments/view/b071ecf8-d5b5-4abb-8fa9-3bd0fb9cccdf/image.png)
+![Diagrama](https://www.lucidchart.com/publicSegments/view/8862784a-f281-49c2-ac0e-7f129239672c/image.jpeg)
 
 ***
 
@@ -41,7 +41,7 @@ _**Crear una partida**_
 
 Los usuarios logeados pueden crear sus propias partidas para que otros se conecten a ella. Al crearla deberá cargar una breve descripción de la historia que están atravesando en el momento del juego y algunos datos más para hacer más descriptiva la partida.
 
-![Diagrama](https://www.lucidchart.com/publicSegments/view/c25da395-7a55-4b0b-baf1-3028354dcf5b/image.png)
+![Diagrama](https://www.lucidchart.com/publicSegments/view/083e3271-a612-4276-b7f3-42cb573e0e5e/image.jpeg)
 
 ***
 
@@ -59,4 +59,4 @@ _**Iniciar iniciativa**_
 
 Los usuarios que tengan el rol DM (DungeonMaster) dentro de la partida pueden iniciar la iniciativa, que es lo que da comienzo para que el resto de lo jugadores puedan tirar los dados en un orden que se establecerá de acuerdo al valor del dado de 20 que tiren.
 
-![Diagrama](https://www.lucidchart.com/publicSegments/view/b4c1c4d8-e339-44a3-990a-9dad6373b38d/image.png)
+![Diagrama](https://www.lucidchart.com/publicSegments/view/4d3324cf-de9a-4d46-88af-e4c47db8678e/image.jpeg)
